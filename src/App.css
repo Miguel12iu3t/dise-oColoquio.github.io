@@ -1,0 +1,611 @@
+/* Navbar */
+.navbar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  position: fixed;
+  margin-top: 0;
+  top: 0;
+}
+.navbar {
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff; 
+  padding: 2rem 3rem; 
+  color: #333;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-size: 40rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  margin: auto;
+  padding: 0;
+}
+
+.navbar-links li {
+  margin: 0 2rem;
+}
+
+.navbar-links a {
+  color: #555;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+  text-align: center;
+}
+
+.navbar-links a:hover {
+  color: #000;
+}
+
+.navbar-links li:last-child a {
+  background-color: #00ff00;
+  color: #333;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-transform: uppercase;
+  font-weight: bold;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-links li:last-child a:hover {
+  background-color: #00cc00;
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.image-below-navbar {
+  text-align: center;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.image-below-navbar img {
+  z-index: -1;
+  max-height: 5rem;
+  object-fit: contain;
+  margin-top: 5rem;
+  background-color: #fff;
+  padding: 0 3rem;
+  border-radius: 0 0 30% 30%;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px,
+    rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.image-below-navbar.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.image-below-navbar.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* SectionImg */
+.section {
+  padding: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  margin: 1.5rem 0;
+}
+
+.image-container {
+  display: flex;
+  flex-wrap: wrap;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  justify-content: center;
+}
+
+.image-item {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 15rem;
+}
+
+.image-item img {
+  width: 15rem;
+  max-height: 15rem;
+  object-fit: cover;
+  margin: auto;
+}
+
+.rounded-full {
+  border-radius: 50%;
+}
+
+.image-label {
+  max-width: 12.5rem;
+  margin: 5 auto;
+  font-size: 1rem;
+  color: #666;
+}
+
+/* Estilos de imagen coloquio */
+.centered-image {
+  display: block; 
+  margin: 0 auto; 
+  margin-bottom: 5rem;
+  max-width: 20rem;
+  height: auto; 
+  padding-top: 2rem; 
+}
+
+/* Estilo para el título */
+.section-title {
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  color: #38a169;
+  margin-bottom: 1rem;
+}
+
+.section-title-2 {
+  font-size: 4 rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.section-title-3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-left: 5rem;
+}
+
+/* Estilo para el párrafo */
+.section-text {
+  font-size: 1.5rem; 
+  line-height: 1.75rem; 
+  text-align: justify;
+  color: #333; 
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+/* Estilo de tablas */
+.table-container {
+  margin: 2rem auto;
+  max-width: 90%;
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  text-align: left;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.styled-table thead tr {
+  background-color: #a5aba8;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 1rem;
+  border: 1px solid #ddd;
+}
+
+.styled-table tbody tr:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+.styled-table tbody tr:hover {
+  background-color: #e2e8f0;
+}
+
+.no-data {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+/* Define anchos específicos para las columnas */
+.styled-table th:nth-child(1), /* Columna "Hora" */
+.styled-table td:nth-child(1) {
+  width: 15%; /* Ajusta según sea necesario */
+}
+
+.styled-table th:nth-child(2), /* Columna "Ponente" */
+.styled-table td:nth-child(2) {
+  width: 25%;
+}
+
+.styled-table th:nth-child(3), /* Columna "Imagen" */
+.styled-table td:nth-child(3) {
+  width: 20%;
+}
+
+.styled-table th:nth-child(4), /* Columna "Conferencia" */
+.styled-table td:nth-child(4) {
+  width: 25%;
+}
+
+.styled-table th:nth-child(5), /* Columna "Modera" */
+.styled-table td:nth-child(5) {
+  width: 15%;
+}
+
+/* Estilo de las imagenes de las tablas */
+.table-image-container {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.table-image-container img {
+  width: 9rem; /* Tamaño más pequeño */
+  height: 9rem; /* Asegura que sea un círculo perfecto */
+  object-fit: cover; /* Ajusta la imagen para que se recorte correctamente */
+  border-radius: 50%; /* Hace los bordes circulares */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra para un efecto más limpio */
+  border: 2px solid #ccc; /* Borde opcional */
+}
+
+/* estilo menu */
+.menu-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.menu-title {
+  font-size: 2rem;
+  color: #38a169;
+  margin-bottom: 1rem;
+}
+
+.menu-description {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.menu-button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.estudiante-button {
+  background-color: #3182ce;
+}
+
+.estudiante-button:hover {
+  background-color: #2b6cb0;
+}
+
+.egresado-button {
+  background-color: #38a169;
+}
+
+.egresado-button:hover {
+  background-color: #2f855a;
+}
+
+/* Estilos del formulario registro estudiantes */
+.form-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  color: #38a169;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.submit-button {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #3182ce;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+  background-color: #2b6cb0;
+}
+
+.welcome-message {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+  color: #333;
+}
+
+.thank-you-message {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.thank-you-message h1 {
+  color: #3182ce;
+}
+
+.thank-you-message p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Estilos de los checkboxes */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin: 0;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.checkbox-group label {
+  font-size: 0.8rem;
+  color: #333;
+  cursor: pointer;
+}
+
+.checkbox-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px; 
+}
+
+/* Estilos del Comité Técnico */
+.comite-tecnico-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.comite-tecnico-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  max-width: 800px;
+}
+
+.comite-tecnico-item {
+  font-size: 1rem;
+  color: #333;
+  background-color: #f9f9f9;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin: 0.5rem;
+}
+
+.comite-tecnico-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Contenedor principal del staff */
+.staff-container {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px;
+}
+
+.staff-list {
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px; 
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.staff-item {
+  white-space: nowrap;
+  font-size: 1rem;
+  text-align: center;
+  background-color: #f9f9f9;
+  padding: 10px 15px;
+  border-radius: 8px; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+  margin: 0.5rem;
+}
+
+/* Estilos del Footer */
+.footer {
+  background-color: #1c1c1c; /* Negro no muy oscuro */
+  color: #f1f1f1; /* Texto claro */
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #3182ce; /* Azul claro */
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .navbar {
+    position: fixed;
+    padding: 1rem 2rem;
+  } 
+
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    background-color: #fff;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100vw;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    align-content: center;
+  }
+  .image-below-navbar img{
+    margin-top: 3.5rem;
+  }
+
+  .menu-toggle:checked + .menu-icon + .navbar-links  {
+    display: flex;
+  }
+
+  .navbar-links li {
+    margin: 0.5rem 0;
+    text-align: center;
+  }
+
+  .navbar-links li:last-child a {
+    margin: 1rem auto;
+  }
+  
+  .section-text {
+    font-size: 1.2rem; 
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+  }
+
+  .comite-tecnico-item {
+    font-size: 0.9rem;
+  }
+  .staff-item {
+    font-size: 0.9rem;
+  }
+}
+
+/* Estilos para tablets y pantallas mayores a 768px */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .navbar {
+    position: relative; 
+    padding: 1rem 2rem; 
+    flex-wrap: wrap;
+  }
+
+  .navbar-links {
+    display: flex;
+    flex-direction: row; /* Mantiene los enlaces en fila */
+    justify-content: center; /* Centra los enlaces */
+    gap: 1rem; /* Espaciado entre enlaces */
+  }
+
+  .navbar-links li {
+    margin: 0; /* Elimina márgenes adicionales */
+  }
+
+  .navbar-links li:last-child a {
+    margin: 0; /* Ajusta el botón del último enlace */
+  }
+
+  .image-below-navbar img {
+    margin-top: 5rem; /* Ajusta el margen superior de la imagen */
+  }
+}
+
